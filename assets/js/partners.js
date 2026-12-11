@@ -1,19 +1,19 @@
 /* Partner logos are managed here. Update only this list. */
 window.partnerLogoItems = [
-  { name: "Partner 01", url: "./assets/images/partners/anova.jpg" },
-  { name: "Partner 02", url: "./assets/images/partners/turan.jpg" },
-  { name: "Partner 03", url: "./assets/images/partners/kral.jpg" },
-  { name: "Partner 04", url: "./assets/images/partners/ozturk.jpg" },
-  { name: "Partner 05", url: "./assets/images/partners/majestik.jpg" },
-  { name: "Partner 06", url: "./assets/images/partners/global.jpg" },
-  { name: "Partner 07", url: "./assets/images/partners/bein.jpg" },
-  { name: "Partner 08", url: "./assets/images/partners/balarisi.jpg" },
-  { name: "Partner 09", url: "./assets/images/partners/wel.jpg" },
-  { name: "Partner 10", url: "./assets/images/partners/koko.jpg" },
-  { name: "Partner 11", url: "./assets/images/partners/dog.jpg" },
-  { name: "Partner 12", url: "./assets/images/partners/raz.jpg" },
-  { name: "Partner 13", url: "./assets/images/partners/fly.jpg" },
-  { name: "Partner 14", url: "./assets/images/partners/fulgent.jpg" }
+  { name: "adanus", url: "./assets/images/partners/adanus.jpg" },
+  { name: "raz", url: "./assets/images/partners/raz.jpg" },
+  { name: "global", url: "./assets/images/partners/global.jpg" },
+  { name: "wel", url: "./assets/images/partners/wel.jpg" },
+  { name: "koko", url: "./assets/images/partners/koko.jpg" },
+  { name: "bein", url: "./assets/images/partners/bein.jpg" },
+  { name: "anova", url: "./assets/images/partners/anova.jpg" },
+  { name: "turan", url: "./assets/images/partners/turan.jpg" },
+  { name: "kral", url: "./assets/images/partners/kral.jpg" },
+  { name: "ozturk", url: "./assets/images/partners/ozturk.jpg" },
+  { name: "majestik", url: "./assets/images/partners/majestik.jpg" },
+  { name: "balarisi", url: "./assets/images/partners/balarisi.jpg" },
+  { name: "dog", url: "./assets/images/partners/dog.jpg" },
+  { name: "fly", url: "./assets/images/partners/fly.jpg" }
 ];
 
 (function () {
